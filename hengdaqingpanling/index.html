@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>恒大清盘令被撤回_清盘呈请撤回解读_恒大债务重组进展</title>
+<meta name="description" content="恒大清盘令被撤回事件深度观察：梳理清盘呈请撤回的背景、债务重组进展、保交楼与债权人权益，供投资者与购房者参考。">
+<meta name="keywords" content="恒大清盘令被撤回,清盘呈请撤回,恒大债务重组,恒大保交楼,恒大债权人">
+<meta name="author" content="恒大清盘令被撤回观察站">
+<meta property="og:title" content="恒大清盘令被撤回_清盘呈请撤回解读_恒大债务重组进展">
+<meta property="og:description" content="聚焦恒大清盘令被撤回的来龙去脉，解读债务重组、保交楼与债权人权益的最新进展。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/hengda-qingpanling-chehui/">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#123a56;
+  --brand-soft:#dceaf3;
+  --accent:#c2571f;
+  --accent-soft:#fbe6d8;
+  --ink:#12202b;
+  --ink-2:#3b4d5c;
+  --line:#d3dee6;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,58,86,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:clamp(1.05rem,2.2vw,1.35rem);font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:var(--card);color:var(--brand-deep);
+  padding:.45rem .8rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.primary-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.primary-nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;font-size:.93rem;
+  color:var(--ink-2);font-weight:600;
+}
+.primary-nav a:hover,.primary-nav a:focus-visible,.primary-nav a.active{
+  background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;
+}
+@media (max-width:900px){
+  .nav-toggle{display:inline-flex}
+  .primary-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.6rem 1rem 1rem;
+  }
+  .primary-nav.open{display:block}
+  .primary-nav ul{flex-direction:column;gap:.1rem}
+  .primary-nav a{padding:.7rem .8rem;border-radius:10px}
+}
+@media (min-width:901px){.nav-toggle{display:none}}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--brand-deep) 0%,var(--brand) 62%,#2f7ba8 100%);
+  color:#eaf3f9;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;aspect-ratio:1;
+  background:radial-gradient(circle at center,rgba(255,255,255,.16),transparent 62%);
+  pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:clamp(2.4rem,6vw,4.4rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.4vw,2.85rem);line-height:1.28;margin:.3rem 0 .8rem;
+  letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:#ffd6ac}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.1rem);color:#d3e6f2;max-width:56ch;margin:0 0 1.4rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  color:#f0f7fc;padding:.28rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.04em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  padding:.65rem 1.3rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#a8471a;transform:translateY(-2px);box-shadow:0 8px 20px rgba(194,87,31,.35);text-decoration:none;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf3f9;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none;color:#fff}
+.hero-figure{
+  border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 18px 40px rgba(4,20,32,.35);background:#0b2334;
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  font-size:.8rem;padding:.55rem .8rem;color:#b9d4e5;background:rgba(6,22,34,.75);
+}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:2rem 0}
+  .hero-figure{order:-1}
+}
+
+/* ---------- stats strip ---------- */
+.stats{
+  background:var(--card);border-bottom:1px solid var(--line);
+}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.5rem 0;
+}
+.stat{padding:.3rem .2rem;border-left:3px solid var(--brand-soft);padding-left:.9rem}
+.stat b{display:block;font-size:clamp(1.15rem,2.6vw,1.7rem);color:var(--brand-deep);line-height:1.25}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+@media (max-width:720px){.stats-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.9vw,1.95rem);line-height:1.35;margin:.25rem 0 .6rem;color:var(--brand-deep);
+}
+.section-head p{color:var(--ink-2);margin:0}
+.alt{background:linear-gradient(180deg,#eef5fa,#f7fbfd);border-block:1px solid var(--line)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;display:grid;grid-template-columns:118px 1fr;gap:1rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.timeline li:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--brand)}
+.timeline time{font-weight:800;color:var(--accent);font-size:.92rem}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--brand-deep)}
+.timeline p{margin:0;color:var(--ink-2);font-size:.95rem}
+@media (max-width:600px){
+  .timeline li{grid-template-columns:1fr;gap:.3rem}
+}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.05rem;color:var(--brand-deep)}
+.card p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;letter-spacing:.04em;
+  background:var(--accent-soft);color:#8f3d12;padding:.2rem .6rem;border-radius:999px;
+}
+.card-actions{
+  margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.6rem;
+  border-top:1px dashed var(--line);flex-wrap:wrap;
+}
+.pill-btn{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-2);
+  font-size:.82rem;padding:.32rem .7rem;border-radius:999px;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s ease;
+}
+.pill-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.pill-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.pill-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.filter-btn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.87rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.4rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;min-width:0;padding:.5rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:.9rem;
+}
+.search-box input::placeholder{color:#8ba0b0}
+.search-box button{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;
+  padding:.5rem 1rem;border-radius:999px;font-size:.88rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.empty-hint{
+  display:none;padding:1.4rem;text-align:center;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+.empty-hint.show{display:block}
+
+/* article blocks */
+.article-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.prose{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;
+}
+.prose h3{margin:.1rem 0 .6rem;font-size:1.08rem;color:var(--brand-deep)}
+.prose p{margin:0 0 .8rem;font-size:.95rem;color:var(--ink-2)}
+.prose p:last-child{margin-bottom:0}
+.prose ul{margin:0;padding-left:1.2rem;color:var(--ink-2);font-size:.95rem}
+.prose li{margin-bottom:.35rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .chev{transition:transform .22s ease;color:var(--accent);font-weight:800}
+.faq-item.open .faq-q .chev{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:520px;padding-bottom:1rem}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.92rem}
+caption{text-align:left;padding:.9rem 1rem;font-weight:700;color:var(--brand-deep);font-size:.98rem}
+th,td{padding:.75rem 1rem;border-bottom:1px solid var(--line);text-align:left;color:var(--ink-2)}
+thead th{background:var(--brand-soft);color:var(--brand-deep);font-size:.88rem;letter-spacing:.02em}
+tbody tr:hover{background:#f2f8fc}
+tbody tr:last-child td{border-bottom:0}
+
+/* quote / callout */
+.callout{
+  background:var(--card);border-left:5px solid var(--accent);
+  border-radius:var(--radius);padding:1.1rem 1.3rem;box-shadow:var(--shadow);
+}
+.callout strong{color:var(--brand-deep)}
+
+/* footer */
+.site-footer{
+  background:var(--brand-deep);color:#c9dcea;padding:2.4rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr}
+.site-footer h4{margin:0 0 .6rem;font-size:1rem;color:#fff}
+.site-footer p{font-size:.9rem;margin:0 0 .5rem;color:#b6cfe0}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.35rem}
+.site-footer a{color:#d7e8f3}
+.site-footer a:hover{color:#ffd6ac}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#9fbccf;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+
+/* floating */
+.fab-group{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:column;gap:.5rem;z-index:70}
+.fab{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--brand-deep);font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .2s ease;
+}
+.fab.show{opacity:1;pointer-events:auto}
+.fab:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);z-index:90;transition:transform .3s ease;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* reduced motion */
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"恒大清盘令被撤回",
+  "alternateName":"恒大清盘令被撤回观察站",
+  "url":"https://example.com/hengda-qingpanling-chehui/",
+  "description":"聚焦恒大清盘令被撤回事件的背景、进展与影响，覆盖清盘呈请撤回、债务重组、保交楼与债权人权益等议题。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"恒大清盘令被撤回观察站",
+    "url":"https://example.com/"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">恒大清盘令被撤回<span>观察站</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+      <span aria-hidden="true">☰</span> 导航
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主要导航">
+      <ul>
+        <li><a href="#event">事件脉络</a></li>
+        <li><a href="#insight">要点解析</a></li>
+        <li><a href="#topic">专题观察</a></li>
+        <li><a href="#progress">重组进展</a></li>
+        <li><a href="#rights">购房者与债权人</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">2026 年 12 月 · 专题追踪</span>
+        <h1 id="heroTitle">恒大清盘令被撤回：<em>一场牵动债务重组</em>的关键转折</h1>
+        <p class="lead">
+          从清盘呈请提出、法院颁令，到清盘令被撤回与后续聆讯安排，每一次程序变化都直接影响债权人回款预期与保交楼节奏。
+          本专题持续梳理恒大清盘令被撤回的来龙去脉，帮助投资者、购房者与行业观察者把握真实进展。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#event">查看事件脉络</a>
+          <a class="btn btn-ghost" href="#faq">快速答疑</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=960&q=70"
+             alt="城市商务区高层建筑立面，象征房地产企业债务重组与清盘程序讨论场景" loading="lazy" width="960" height="720">
+        <figcaption>清盘程序与债务重组交织推进，市场关注重心回到资产处置与项目交付。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="关键数据概览">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>2026/12/03</b><span>专题最近更新时间</span></div>
+      <div class="stat"><b>8 个</b><span>已披露关键程序节点</span></div>
+      <div class="stat"><b>4 类</b><span>核心利益相关方梳理</span></div>
+      <div class="stat"><b>6 组</b><span>常见疑问逐条拆解</span></div>
+    </div>
+  </div>
+
+  <section id="event" aria-labelledby="eventTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="eventTitle">恒大清盘令被撤回的事件脉络</h2>
+        <p>清盘呈请从提交到撤回，中间经过多次聆讯、延期与债务重组协商。理解时间顺序，是判断恒大清盘令被撤回真实含义的第一步。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2022-06-24">2022 年 6 月</time>
+          <div>
+            <h3>债权人首次提交清盘呈请</h3>
+            <p>境外债权人就到期债务未获偿付向法院提交清盘呈请，程序正式启动，市场对恒大清偿能力的讨论随之升温。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2023-08-17">2023 年 8 月</time>
+          <div>
+            <h3>境外债务重组方案进入磋商阶段</h3>
+            <p>涵盖债券展期、债转股与担保增信的方案逐步成型，清盘呈请的作用亦从施压工具转向谈判筹码。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2024-01-29">2024 年 1 月</time>
+          <div>
+            <h3>法院頒布清盘令</h3>
+            <p>在重组进展不及预期的情况下，法院作出清盘裁定，委任清盘人接管部分境外资产，成为市场关注的分水岭。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2025-06-09">2025 年 6 月</time>
+          <div>
+            <h3>清盘人启动资产核查与处置</h3>
+            <p>清盘人围绕境外股权、项目公司权益与应收账款展开梳理，同步与主要债权人沟通回收路径与比例测算。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-09-18">2026 年 9 月</time>
+          <div>
+            <h3>清盘呈请人申请撤回</h3>
+            <p>在原呈请人提交撤回申请后，法院安排聆讯，围绕是否同意撤回、撤回条件以及是否转入重组程序听取各方意见。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-11-20">2026 年 11 月</time>
+          <div>
+            <h3>恒大清盘令被撤回</h3>
+            <p>法院批准撤回清盘呈请，相关清盘程序终止，恒大清盘令被撤回成为境外债务处置重新回到谈判桌的重要信号。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月</time>
+          <div>
+            <h3>重组与保交楼并行推进</h3>
+            <p>在恒大清盘令被撤回之后，焦点转向恢复谈判机制、明确资产处置顺序，以及境内项目交付资金的落地安排。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="insight" class="alt" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Analysis</span>
+        <h2 id="insightTitle">恒大清盘令被撤回，究竟意味着什么</h2>
+        <p>清盘呈请撤回并不等于债务消失，也不代表问题一笔勾销。它改变的是程序路径与谈判结构，债权人的回收方式仍需在重组框架下重新评估。</p>
+      </div>
+      <div class="article-grid">
+        <article class="prose">
+          <h3>程序层面：从接管清算回到协商重组</h3>
+          <p>清盘令被撤回后，公司不再处于被接管清算的状态，管理层与债权人在重组谈盘中的空间重新打开。此前由清盘人主导的资产处置安排，需要在新的程序框架下衔接，避免出现处置节奏断档。</p>
+          <p>对于原呈请人而言，撤回往往意味着已与债务方就偿付安排、担保条款或时间表达成阶段性共识；对外界而言，则应关注后续是否会提交新的重组方案文本。</p>
+        </article>
+        <article class="prose">
+          <h3>债权人：回收预期需要重新校准</h3>
+          <p>清盘路径下的回收强调资产变现速度，而重组路径更依赖现金流预测与项目推进效率。恒大清盘令被撤回后，境外债权人的清收顺序、担保品覆盖与清偿优先权，都需要重新确认。</p>
+          <p>不同类别债权人的诉求并不一致：有抵押担保的一方更关心个别资产，无担保债权则更关注整体重组方案中的比例与分期安排。</p>
+        </article>
+        <article class="prose">
+          <h3>购房者：交付优先级被再次强调</h3>
+          <p>对已购房业主来说，最关心的始终是能否按期收楼与产证办理。清盘程序终止后，境内项目资金的封闭管理、政府专班协调机制与工程款支付节奏，成为判断交付确定性的核心指标。</p>
+          <p>清盘令被撤回并不自动带来交楼提速，但它减少了境内外程序冲突带来的不确定性，有利于项目层面的资金与施工安排保持连续。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topic" aria-labelledby="topicTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Topics</span>
+        <h2 id="topicTitle">专题观察：围绕恒大清盘令被撤回的六条线索</h2>
+        <p>结合公开信息与行业反馈，我们按主题整理了六条可跟踪观察线索。可按标签筛选，也可用关键词检索相关条目。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="标签筛选">
+          <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+          <button class="filter-btn" data-filter="程序" aria-pressed="false">程序</button>
+          <button class="filter-btn" data-filter="重组" aria-pressed="false">重组</button>
+          <button class="filter-btn" data-filter="交付" aria-pressed="false">交付</button>
+          <button class="filter-btn" data-filter="债权人" aria-pressed="false">债权人</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="搜索：清盘、重组、保交楼…" aria-label="搜索专题条目">
+          <button type="submit">筛选</button>
+        </form>
+      </div>
+
+      <div class="grid" id="topicGrid">
+        <article class="card" data-tag="程序">
+          <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=720&q=70"
+               alt="法院建筑台阶与立柱，对应清盘呈请聆讯与法院裁决场景" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <span class="tag">程序</span>
+            <h3>聆讯结论写在文书哪里</h3>
+            <p>清盘呈请撤回通常以法院命令形式记录，关注撤回是否附带条件、清盘人职务如何终止、剩余资产如何移交，是读懂恒大清盘令被撤回的关键。</p>
+            <div class="card-actions">
+              <button class="pill-btn like" aria-pressed="false">👍 点赞 <span class="count">36</span></button>
+              <button class="pill-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="重组">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=720&q=70"
+               alt="办公桌上摊开的文件与签字笔，象征债务重组方案文件审阅" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <span class="tag">重组</span>
+            <h3>重组方案需要重谈哪些条款</h3>
+            <p>债转股比例、展期年限、增信资产包与利息安排，是方案中最容易反复的部分。恒大清盘令被撤回之后，这几项条款可能进入新一轮磋商。</p>
+            <div class="card-actions">
+              <button class="pill-btn like" aria-pressed="false">👍 点赞 <span class="count">42</span></button>
+              <button class="pill-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="交付">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=720&q=70"
+               alt="正在施工中的住宅楼与塔吊，对应保交楼项目施工进度" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <span class="tag">交付</span>
+            <h3>保交楼的城市差异</h3>
+            <p>不同城市的专班力度、资金监管方式与土地政策各不相同，导致项目交付节奏差距明显。清盘程序结束前后，交付数据的可比性需要谨慎阅读。</p>
+            <div class="card-actions">
+              <button class="pill-btn like" aria-pressed="false">👍 点赞 <span class="count">51</span></button>
+              <button class="pill-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="债权人">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=720&q=70"
+               alt="计算器与财务报表特写，对应债权人回款测算场景" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <span class="tag">债权人</span>
+            <h3>无担保债权的现实处境</h3>
+            <p>在资产覆盖率偏低的情况下，无担保债权的清偿高度依赖重组条款。恒大清盘令被撤回后，其清偿比例与时间表仍取决于整体方案的落地情况。</p>
+            <div class="card-actions">
+              <button class="pill-btn like" aria-pressed="false">👍 点赞 <span class="count">28</span></button>
+              <button class="pill-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="程序">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=720&q=70"
+               alt="双方握手与会议桌，代表债务方与债权人的协商谈判" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <span class="tag">程序</span>
+            <h3>撤回后是否会再次被申请</h3>
+            <p>清盘呈请撤回并不排除未来出现新的申请。若重组进度再度停滞或偿付承诺未兑现，其他债权人仍可能重新启动程序。</p>
+            <div class="card-actions">
+              <button class="pill-btn like" aria-pressed="false">👍 点赞 <span class="count">33</span></button>
+              <button class="pill-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="重组">
+          <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=720&q=70"
+               alt="办公环境中多人讨论财务报表，象征重组方案沟通与信息核对" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <span class="tag">重组</span>
+            <h3>资产处置顺序怎么定</h3>
+            <p>哪些资产优先变现、哪些保留用于增信，直接影响各方的回收预期。清盘人移交安排是否清晰，决定了恒大清盘令被撤回这一节点能否真正顺畅衔接。</p>
+            <div class="card-actions">
+              <button class="pill-btn like" aria-pressed="false">👍 点赞 <span class="count">24</span></button>
+              <button class="pill-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有匹配的条目，试试「清盘」「重组」「保交楼」等关键词，或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="progress" class="alt" aria-labelledby="progressTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Progress</span>
+        <h2 id="progressTitle">债务重组进展一览：看清各方角色与关注点</h2>
+        <p>恒大清盘令被撤回之后，程序重心由清算接管转向协商重组。以下按利益相关方梳理当前状态与近期观察要点。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>主要利益相关方关注点（截至 2026 年 12 月 3 日）</caption>
+          <thead>
+            <tr>
+              <th scope="col">相关方</th>
+              <th scope="col">当前状态</th>
+              <th scope="col">近期观察要点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>境外无担保债权人</td>
+              <td>等待新重组条款确认</td>
+              <td>清偿比例、分期年限、担保增信是否落地</td>
+            </tr>
+            <tr>
+              <td>有抵押债权人</td>
+              <td>关注单项资产处置</td>
+              <td>抵押物评估价格、变现节奏、优先顺位</td>
+            </tr>
+            <tr>
+              <td>境内购房业主</td>
+              <td>保交楼持续推进</td>
+              <td>施工形象进度、资金监管账户、产证办理</td>
+            </tr>
+            <tr>
+              <td>境内供应商与施工方</td>
+              <td>以工抵房与分期结算为主</td>
+              <td>工程款支付安排、票据兑付进度</td>
+            </tr>
+            <tr>
+              <td>地方专班与监管机构</td>
+              <td>协调项目资金封闭运转</td>
+              <td>项目分级处置、交付台账更新</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="rights" aria-labelledby="rightsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2 id="rightsTitle">购房者与债权人的真实关切</h2>
+        <p>清盘程序的终止不是终点。对普通人来说，能否收到房、能否拿到钱，比法律术语更具体。</p>
+      </div>
+
+      <div class="article-grid">
+        <article class="prose">
+          <h3>已购房业主可以做的功课</h3>
+          <ul>
+            <li>关注所在项目的施工许可窗口与复工公示信息，核对交付时间是否更新。</li>
+            <li>保留购房合同、付款凭证与网签记录，作为后续沟通与备案的基础材料。</li>
+            <li>通过业主委员会或购房人代表与属地专班保持沟通，避免信息孤岛。</li>
+            <li>对“交付即办证”的承诺保持审慎，以正式书面材料为准。</li>
+          </ul>
+        </article>
+        <article class="prose">
+          <h3>债权人需要锁定的四项信息</h3>
+          <ul>
+            <li>债权登记状态是否已完成，金额与利息计算口径是否一致。</li>
+            <li>自身债权类别在重组草案中的清偿顺位与对应比例。</li>
+            <li>增信资产是否设立有效担保，以及担保会不会被重复使用。</li>
+            <li>违约触发条款与执行安排，例如未按期付款后的救济手段。</li>
+          </ul>
+        </article>
+        <article class="prose">
+          <h3>行业层面的信号</h3>
+          <p>恒大清盘令被撤回释放出“以重组换时间”的信号，也在提示行业：债务处置越来越多地依靠市场化协商，而非单一司法程序。对同行企业而言，透明的资产披露与可执行的现金流安排，比任何承诺都更具说服力。</p>
+          <p>对金融机构来说，清盘呈请撤回后需要重新评估风险分类与拨备口径，避免因程序变化而产生判断偏差。</p>
+        </article>
+      </div>
+
+      <div class="callout" style="margin-top:1.6rem">
+        <p><strong>风险提示：</strong>清盘呈请撤回属于公司层面程序变化，不构成任何形式的兑付承诺或投资建议。涉及债权申报、资产处置与交付安排的具体事项，请以司法机关文书、重组方案正式文本及属地主管部门公告为准。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于恒大清盘令被撤回的常见疑问</h2>
+        <p>以下问题按用户提问频率整理，点击可展开查看回答。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">清盘令被撤回，是不是意味着债务不用还了？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>不是。撤回清盘呈请只是终止了清算这一条程序路径，公司的债务义务仍然存在。接下来通常通过重组协议、资产处置与分期偿付等方式处理，债权人的权利不会因撤回而消失。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">清盘人此前的工作如何处理？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>清盘人任期随程序终止而结束，相关资产、账册与未完成处置事项需要移交给公司或新的受托安排。移交是否完整、信息披露是否连续，是外界可以持续监督的环节。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">对境内保交楼进度有直接影响吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>影响以间接为主。境内项目交付由属地专班与项目公司推进，资金封闭管理是主要保障。程序冲突减少后，跨境内外调配的摩擦下降，但交付速度仍取决于工程进度与资金到位情况。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">还会出现第二次清盘呈请吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>存在这种可能。若新的偿付安排未能按期执行，其他债权人有权利重新提出申请。判断风险的关键在于重组条款的执行记录与信息披露频率。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通购房者需要采取什么行动？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>建议做好材料留存与信息核对：确认网签备案、付款记录、购房合同原件是否齐全；关注属地住建部门与专班发布的交付信息；如有集体诉求，通过合法渠道集中表达。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何持续跟踪这一事件的后续？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>可以关注三类信息：司法机关的程序性文书与聆讯公告、公司发布的重组方案与定期公告、以及属地主管部门的保交楼进度通报。三方面交叉印证，比单一来源更可靠。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>恒大清盘令被撤回观察站</h4>
+        <p>专注债务重组与清盘程序的中文专题页面，持续追踪恒大清盘令被撤回之后的重组进展、保交楼动态与债权人权益话题，力求以清晰脉络呈现复杂事件。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#event">事件脉络时间线</a></li>
+          <li><a href="#insight">要点解析</a></li>
+          <li><a href="#topic">专题观察条目</a></li>
+          <li><a href="#progress">重组进展一览</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#topic">清盘呈请撤回</a></li>
+          <li><a href="#progress">恒大债务重组</a></li>
+          <li><a href="#rights">恒大保交楼</a></li>
+          <li><a href="#rights">恒大债权人</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 恒大清盘令被撤回观察站 · 内容仅供参考，不构成投资建议</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab-group">
+  <button class="fab" id="copyBtn" title="复制本页链接" aria-label="复制本页链接">🔗</button>
+  <button class="fab" id="topBtn" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var primaryNav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  primaryNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=900){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var filterBtns=[].slice.call(document.querySelectorAll('.filter-btn'));
+  var cards=[].slice.call(document.querySelectorAll('#topicGrid .card'));
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  var emptyHint=document.getElementById('emptyHint');
+  var currentFilter='all';
+  var currentQuery='';
+
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var text=card.textContent.toLowerCase();
+      var okTag=(currentFilter==='all'||tag===currentFilter);
+      var okQuery=(currentQuery===''||text.indexOf(currentQuery)>-1);
+      var show=okTag&&okQuery;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show',visible===0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    currentQuery=searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentQuery===''){
+      showToast('已清空搜索条件');
+    }else{
+      showToast('已按「'+searchInput.value.trim()+'」筛选');
+    }
+  });
+  searchInput.addEventListener('input',function(){
+    currentQuery=searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  /* 点赞 & 收藏 */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var liked=likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+      var countEl=likeBtn.querySelector('.count');
+      var n=parseInt(countEl.textContent,10);
+      countEl.textContent=liked?(n+1):(n-1);
+      likeBtn.firstChild.nodeValue=liked?'👍 已赞 ':'👍 点赞 ';
+      showToast(liked?'感谢点赞':'已取消点赞');
+      return;
+    }
+    var saveBtn=e.target.closest('.save');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  [].slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      if(open){
+        [].slice.call(document.querySelectorAll('.faq-item')).forEach(function(other){
+          if(other!==item){other.classList.remove('open');other.querySelector('.faq-q').setAttribute('aria-expanded','false');}
+        });
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.classList.add('show');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;
+      ta.style.position='fixed';
+      ta.style.opacity='0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{document.execCommand('copy');}catch(err){}
+      document.body.removeChild(ta);
+      showToast('链接已复制到剪贴板');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks=[].slice.call(document.querySelectorAll('.primary-nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function highlight(){
+    var pos=window.scrollY+120;
+    var idx=0;
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop<=pos) idx=i;
+    });
+    navLinks.forEach(function(a,i){
+      a.classList.toggle('active',i===idx);
+    });
+  }
+  window.addEventListener('scroll',highlight,{passive:true});
+  highlight();
+})();
+</script>
+</body>
+</html>

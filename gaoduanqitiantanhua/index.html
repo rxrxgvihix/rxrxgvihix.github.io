@@ -1,0 +1,1153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高端七天探花_七天深度探访私享行程_高端城市探访定制</title>
+<meta name="description" content="高端七天探花品牌官网，专注七天深度探访与私享行程定制，提供高端城市探访、人文夜游、私厨宴席与一对一管家服务，行程透明、预约便捷。">
+<meta name="keywords" content="高端七天探花,七天深度探访,高端城市探访,私享行程定制">
+<link rel="canonical" href="https://www.gaoduankantanqi.com/">
+<meta property="og:title" content="高端七天探花_七天深度探访私享行程_高端城市探访定制">
+<meta property="og:description" content="高端七天探花，七天深度探访与私享行程定制品牌，覆盖城市夜游、私厨宴席、酒廊沙龙与一对一管家服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#101828;
+  --ink-2:#344054;
+  --muted:#667085;
+  --line:#e4e7ec;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --brand:#4f3ddb;
+  --brand-2:#7b61ff;
+  --brand-soft:#eeecff;
+  --accent:#0f9d8a;
+  --accent-soft:#e6f6f3;
+  --gold:#c9a227;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(16,24,40,.08);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;letter-spacing:.2px}
+p{margin:0 0 1em}
+.wrap{width:min(100%,var(--max));margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand)}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),#2c1f8c);
+  color:#fff;font-size:.82rem;letter-spacing:.3px;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;padding-block:8px}
+
+/* 导航 */
+.header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:saturate(160%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:18px;padding-block:12px}
+.logo{
+  font-size:clamp(1.05rem,1.5vw,1.3rem);font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:9px;white-space:nowrap;
+}
+.logo .dot{
+  width:11px;height:11px;border-radius:50%;
+  background:conic-gradient(var(--brand),var(--accent),var(--gold),var(--brand));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+.nav-links{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  padding:8px 13px;border-radius:999px;color:var(--ink-2);font-size:.94rem;
+  transition:background .25s,color .25s,transform .25s;
+}
+.nav-links a:hover{background:var(--brand-soft);color:var(--brand);transform:translateY(-1px)}
+.nav-links a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-cta{
+  padding:9px 18px;border-radius:999px;background:var(--ink);color:#fff;font-size:.9rem;
+  border:1px solid var(--ink);transition:.25s;white-space:nowrap;
+}
+.nav-cta:hover{background:var(--brand);border-color:var(--brand);transform:translateY(-1px)}
+.burger{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  margin-left:auto;
+}
+.burger span{display:block;width:19px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 85% -10%,#dcd6ff 0%,transparent 60%),
+             radial-gradient(900px 420px at 0% 20%,#d7f2ee 0%,transparent 55%),
+             linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(44px,7vw,88px) 0 clamp(36px,5vw,60px);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,4vw,52px);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;background:var(--brand-soft);color:var(--brand);
+  font-size:.82rem;font-weight:600;padding:7px 14px;border-radius:999px;margin-bottom:18px;
+}
+.hero h1{font-size:clamp(1.9rem,4.1vw,3rem);font-weight:800;margin-bottom:16px}
+.hero h1 em{
+  font-style:normal;color:var(--brand);
+  background:linear-gradient(180deg,transparent 62%,var(--brand-soft) 62%);
+  padding-inline:2px;
+}
+.hero-lead{color:var(--ink-2);font-size:clamp(1rem,1.25vw,1.12rem);max-width:60ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;
+  font-weight:600;font-size:.96rem;border:1px solid transparent;transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 12px 24px rgba(79,61,219,.26)}
+.btn-primary:hover{background:#3d2cc4;transform:translateY(-2px);box-shadow:0 16px 30px rgba(79,61,219,.32)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+.stat{background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stat b{display:block;font-size:clamp(1.2rem,2.2vw,1.6rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--muted)}
+.hero-art{position:relative}
+.hero-art figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;transition:transform .8s ease}
+.hero-art figure:hover img{transform:scale(1.04)}
+.hero-float{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+  max-width:230px;
+}
+.hero-float b{display:block;color:var(--brand);font-size:.95rem}
+
+/* 通用 section */
+.section{padding:clamp(48px,6vw,84px) 0}
+.section-head{max-width:72ch;margin-bottom:clamp(24px,3vw,40px)}
+.eyebrow{
+  color:var(--accent);font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  display:block;margin-bottom:10px;
+}
+.section-head h2{font-size:clamp(1.5rem,2.8vw,2.15rem);font-weight:800}
+.section-head p{color:var(--muted);margin:0}
+.bg-white{background:#fff;border-block:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:20px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;transition:transform .3s,box-shadow .3s,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfc8ff}
+.card h3{font-size:1.08rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.93rem;margin:0}
+.card .ic{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:14px;font-size:1rem;
+}
+
+/* 行程表格 */
+.plans{display:grid;gap:18px;grid-template-columns:repeat(3,1fr)}
+.plan{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;
+  display:flex;flex-direction:column;transition:.3s;position:relative;overflow:hidden;
+}
+.plan::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:4px;background:var(--line);transition:.3s;
+}
+.plan:hover{border-color:var(--brand-2);box-shadow:var(--shadow);transform:translateY(-4px)}
+.plan:hover::after{background:linear-gradient(90deg,var(--brand),var(--accent))}
+.plan.featured{border-color:var(--brand);background:linear-gradient(180deg,#fbfaff,#fff)}
+.plan.featured::after{background:linear-gradient(90deg,var(--brand),var(--gold))}
+.plan-tag{
+  position:absolute;top:16px;right:16px;font-size:.72rem;font-weight:700;color:#fff;
+  background:var(--brand);padding:4px 10px;border-radius:999px;
+}
+.plan h3{font-size:1.15rem;margin-bottom:4px}
+.plan .price{font-size:1.7rem;font-weight:800;color:var(--brand);line-height:1.2;margin:10px 0 4px}
+.plan .price small{font-size:.78rem;color:var(--muted);font-weight:500}
+.plan ul{margin:16px 0 22px;display:grid;gap:9px}
+.plan li{
+  font-size:.9rem;color:var(--ink-2);padding-left:22px;position:relative;
+}
+.plan li::before{
+  content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:50%;
+  background:var(--accent-soft);box-shadow:inset 0 0 0 2px var(--accent);
+}
+.plan .btn{margin-top:auto;justify-content:center}
+
+/* 透明清单 / 价值区 */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(22px,4vw,48px);align-items:start}
+.figure-card{
+  border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff;
+}
+.figure-card img{aspect-ratio:16/11;object-fit:cover}
+.figure-card figcaption{padding:14px 18px;font-size:.85rem;color:var(--muted)}
+.checklist{display:grid;gap:14px}
+.check-item{
+  display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;
+  transition:.25s;
+}
+.check-item:hover{border-color:var(--brand-2);transform:translateX(3px)}
+.check-item b{color:var(--ink);font-size:.98rem;display:block;margin-bottom:2px}
+.check-item span{color:var(--muted);font-size:.9rem}
+.check-num{
+  flex:0 0 34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:.9rem;
+}
+
+/* 搜索筛选 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:22px;
+}
+.search-box{
+  flex:1 1 260px;position:relative;
+}
+.search-box input{
+  width:100%;padding:12px 42px 12px 16px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.94rem;transition:.25s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);outline:none}
+.search-box .mag{position:absolute;right:16px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.86rem;transition:.22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.85rem;color:var(--muted);margin-bottom:16px}
+.result-hint b{color:var(--brand)}
+
+/* 故事卡 */
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.3s;
+}
+.story:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfc8ff}
+.story img{aspect-ratio:16/10;object-fit:cover;transition:transform .7s}
+.story:hover img{transform:scale(1.05)}
+.story-body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.story-meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em;margin-bottom:8px}
+.story h3{font-size:1.05rem;margin-bottom:8px}
+.story-body p{font-size:.92rem;color:var(--muted);margin-bottom:16px}
+.story-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;align-items:center}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;
+  font-size:.84rem;color:var(--ink-2);transition:.22s;display:inline-flex;align-items:center;gap:6px;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn[data-active="true"]{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.more-link{
+  margin-left:auto;font-size:.84rem;color:var(--brand);font-weight:600;border:none;background:none;padding:6px 2px;
+  border-bottom:1px dashed transparent;transition:.22s;
+}
+.more-link:hover{border-bottom-color:var(--brand)}
+
+/* 数据条 */
+.metrics{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+  background:linear-gradient(120deg,#1b1450,#3a2a9e 55%,#0f7d70);
+  color:#fff;border-radius:22px;padding:clamp(24px,4vw,40px);
+}
+.metric b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.15;letter-spacing:.5px}
+.metric span{font-size:.84rem;color:rgba(255,255,255,.78)}
+
+/* 问答 */
+.faq{display:grid;gap:12px;max-width:900px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 18px;transition:.25s;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:16px 30px 16px 0;font-weight:600;font-size:.98rem;position:relative;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-size:1.2rem;font-weight:700;transition:.25s;
+}
+.faq details[open] summary::after{content:"–"}
+.faq .answer{padding:0 0 18px;color:var(--muted);font-size:.93rem}
+
+/* 评价 */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.quote{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  transition:.3s;position:relative;
+}
+.quote:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.quote::before{
+  content:"“";position:absolute;top:8px;right:18px;font-size:3.4rem;color:var(--brand-soft);line-height:1;
+}
+.quote p{font-size:.93rem;color:var(--ink-2)}
+.quote footer{font-size:.82rem;color:var(--muted);display:flex;flex-direction:column}
+.quote footer b{color:var(--ink);font-size:.9rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#241a63,#4f3ddb 60%,#0f9d8a);
+  color:#fff;border-radius:24px;padding:clamp(28px,5vw,56px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;
+}
+.cta h2{font-size:clamp(1.5rem,2.8vw,2.1rem)}
+.cta p{color:rgba(255,255,255,.85);margin:0}
+.cta .btn-white{
+  background:#fff;color:var(--brand);border-radius:999px;padding:14px 28px;font-weight:700;
+  display:inline-flex;transition:.25s;border:none;
+}
+.cta .btn-white:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(0,0,0,.22)}
+
+/* 页脚 */
+.footer{background:#0f1222;color:#c6cbe0;padding:clamp(36px,5vw,60px) 0 0;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px}
+.footer h4{color:#fff;font-size:.95rem;margin-bottom:14px}
+.footer a{color:#c6cbe0;font-size:.9rem;transition:.22s}
+.footer a:hover{color:#fff;padding-left:3px}
+.footer li{margin-bottom:9px}
+.footer .logo{color:#fff;margin-bottom:12px}
+.footer .logo .dot{box-shadow:0 0 0 4px rgba(255,255,255,.12)}
+.footer p{font-size:.88rem;color:#98a1bd}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:34px;padding:18px 0;
+  font-size:.82rem;color:#8d95b1;display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;
+}
+
+/* 浮动按钮 */
+.float-top{
+  position:fixed;right:clamp(14px,3vw,26px);bottom:clamp(16px,4vw,28px);z-index:80;
+  width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);
+  display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;font-size:1rem;
+}
+.float-top.show{opacity:1;pointer-events:auto}
+.float-top:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+
+/* Toast & Modal */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:120;
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;z-index:130;display:grid;place-items:center;padding:20px;
+  background:rgba(16,24,40,.55);backdrop-filter:blur(3px);
+  opacity:0;visibility:hidden;transition:.28s;
+}
+.modal.open{opacity:1;visibility:visible}
+.modal-card{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:clamp(24px,4vw,34px);
+  box-shadow:0 24px 60px rgba(0,0,0,.28);transform:translateY(14px);transition:.28s;max-height:86vh;overflow:auto;
+}
+.modal.open .modal-card{transform:translateY(0)}
+.modal h3{font-size:1.2rem;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.modal .x{border:none;background:var(--bg);width:34px;height:34px;border-radius:50%;color:var(--muted);flex:0 0 34px;font-size:1rem}
+.modal .x:hover{background:var(--brand-soft);color:var(--brand)}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.author-line{font-size:.85rem;color:var(--muted);margin-bottom:14px}
+.author-line b{color:var(--brand)}
+.form-row{display:grid;gap:12px;margin-top:16px}
+.form-row input,.form-row textarea{
+  width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);font:inherit;font-size:.92rem;
+  background:var(--bg);color:var(--ink);
+}
+.form-row input:focus,.form-row textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-art{order:-1}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.plans,.quotes{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr;text-align:left}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:12px clamp(16px,4vw,32px) 18px;gap:4px;
+    display:none;box-shadow:0 16px 24px rgba(16,24,40,.08);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 14px;border-radius:12px}
+  .nav-cta{display:none}
+  .grid-3,.plans,.quotes,.grid-2{grid-template-columns:1fr}
+  .metrics{grid-template-columns:repeat(2,1fr);gap:14px}
+  .hero-stats{grid-template-columns:1fr;gap:10px}
+  .hero-float{position:static;margin-top:14px;max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  .more-link{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"高端七天探花",
+  "alternateName":"高端七天探花私享行程",
+  "url":"https://www.gaoduankantanqi.com/",
+  "description":"高端七天探花，专注七天深度探访与私享行程定制，涵盖城市探访、人文夜游、私厨宴席与一对一管家服务。",
+  "areaServed":["上海","北京","成都","杭州","深圳"],
+  "foundingDate":"2018-05-12",
+  "slogan":"七天，把一座城市读到位",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"客户咨询",
+    "telephone":"+86-400-000-0707",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>高端七天探花 · 2026 冬季档期开放预约 · 每城每日限量 6 组</span>
+    <span>预约热线：400-000-0707</span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="高端七天探花首页">
+      <span class="dot" aria-hidden="true"></span>高端七天探花
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navlinks" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navlinks" aria-label="页面导航">
+      <a href="#theme">探访主题</a>
+      <a href="#plans">行程方案</a>
+      <a href="#journey">七日节奏</a>
+      <a href="#stories">城市笔记</a>
+      <a href="#faq">常见问题</a>
+      <a href="#book" class="nav-cta">预约咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">七天深度探访 · 私享行程定制</span>
+        <h1 id="hero-title">高端七天探花，<em>把一座城市读到位</em></h1>
+        <p class="hero-lead">高端七天探花不是一次寻常旅行，而是一段被精心编排的七天城市深度探访。我们把建筑、餐饮、艺术、街巷与人的故事串成同一条线：清晨的市集、午后的老宅、入夜后的酒廊与天台。七天里你会遇到三位以上的在地引路人，走完不少于十四个非公开场景，并在最后一天拥有一份属于自己的城市手记。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plans">查看七天行程方案</a>
+          <a class="btn btn-ghost" href="#journey">了解七日节奏</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>7 天</b><span>完整城市深度节奏</span></div>
+          <div class="stat"><b>14+</b><span>非公开探访场景</span></div>
+          <div class="stat"><b>1 对 1</b><span>全程私享管家</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1200&q=70" alt="高端七天探花行程中的城市夜景，高楼灯光与穿行街道相映，体现深度探访氛围" loading="eager" width="1200" height="900">
+        </figure>
+        <div class="hero-float">
+          <b>本期精选 · 上海</b>
+          外滩后巷、武康路老洋房、收藏级酒廊与私厨晚宴，七天走完一套完整城市读本。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 探访主题 -->
+  <section class="section" id="theme" aria-labelledby="theme-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">What we explore</span>
+        <h2 id="theme-title">高端七天探花的六个探访主题</h2>
+        <p>每一次七天行程都由这六个主题交叉编排，避免“打卡式”观光，让人真正进入城市的生活纹理。主题可按城市调换顺序，也可按照同行者的兴趣重新配比。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ic" aria-hidden="true">01</div>
+          <h3>建筑与老宅</h3>
+          <p>由建筑学背景的引路人带队，进入带有历史层次的街区与老宅。理解窗、砖、檐口与街道尺度背后的年代判断，而不只是拍摄一面好看的墙。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">02</div>
+          <h3>餐桌与私厨</h3>
+          <p>三场不同规格的私厨宴席：一次在居民区的家常厨房，一次在主厨的工作台旁，一次在可以俯瞰城市的露台。菜单按季节与当日抵达的食材调整。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">03</div>
+          <h3>市集与街巷</h3>
+          <p>清晨六点半的菜场、午后的小型旧货市集、傍晚的修鞋摊与理发店。七天探花会安排两次以上清晨出行动线，看起来朴素，却是理解城市最快的方式。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">04</div>
+          <h3>艺术与收藏</h3>
+          <p>美术馆常规展之外的私人收藏空间、画廊后台与艺术家工作室。讲解不追求学术密度，而是回答一个问题：这些作品为什么出现在这里。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">05</div>
+          <h3>夜游与酒廊</h3>
+          <p>晚上八点之后的城市是另一个版本。三晚分别安排在安静的酒廊、有天台的高处、以及需要引荐才能进入的小型空间，节奏从慢到快再回到慢。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">06</div>
+          <h3>人与人</h3>
+          <p>七天里我们会安排三次与当地人的深度对谈：一位手艺人、一位策展人、一位开了十几年小店的老板。探访的意义，最终落在这些具体的交谈上。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行程方案 -->
+  <section class="section bg-white" id="plans" aria-labelledby="plans-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Signatures</span>
+        <h2 id="plans-title">三档七天探花行程方案</h2>
+        <p>三档方案共享同一套核心理念，差别在于同行规模、管家配置与可进入的场景层级。所有方案均为七天六晚，含接送、预约与全程管家，不含个人消费。</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <h3>轻享版 · 同行</h3>
+          <div class="price">¥12,800 <small>/ 人起</small></div>
+          <p style="color:var(--muted);font-size:.9rem;margin:0">适合两人同行，节奏舒缓，以城市日常探访为主，留出充足的自由时间。</p>
+          <ul>
+            <li>七天六晚 · 两人成行</li>
+            <li>专属管家 1 名，9:00–21:00 在线</li>
+            <li>10 个探访场景 + 2 场私厨</li>
+            <li>全程预约与路线编排</li>
+            <li>城市探访手记一本</li>
+          </ul>
+          <button class="btn btn-ghost" data-plan="轻享版 · 同行">选择此方案</button>
+        </article>
+        <article class="plan featured">
+          <span class="plan-tag">最受欢迎</span>
+          <h3>臻选版 · 私享</h3>
+          <div class="price">¥28,600 <small>/ 人起</small></div>
+          <p style="color:var(--muted);font-size:.9rem;margin:0">最完整的一档，三位在地引路人接续带队，夜游与私厨各增加一场。</p>
+          <ul>
+            <li>七天六晚 · 四人以内小团</li>
+            <li>专属管家 1 名 + 司机 1 名</li>
+            <li>14 个探访场景 + 3 场私厨</li>
+            <li>艺术家工作室、私人收藏空间各 1 次</li>
+            <li>三天夜游酒廊动线</li>
+            <li>行程摄影跟拍半天</li>
+          </ul>
+          <button class="btn btn-primary" data-plan="臻选版 · 私享">选择此方案</button>
+        </article>
+        <article class="plan">
+          <h3>定制版 · 独享</h3>
+          <div class="price">预约制 <small>面议</small></div>
+          <p style="color:var(--muted);font-size:.9rem;margin:0">完全按需求搭建，可取用任何主题组合，适合家庭出行或商务接待场景。</p>
+          <ul>
+            <li>七天六晚 · 人数不限</li>
+            <li>管家团队 + 全程专车</li>
+            <li>场景层级可开放至最高</li>
+            <li>定制宴席与专属对谈嘉宾</li>
+            <li>行前一对一需求访谈</li>
+          </ul>
+          <button class="btn btn-ghost" data-plan="定制版 · 独享">咨询定制</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 七日节奏 -->
+  <section class="section" id="journey" aria-labelledby="journey-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head" style="margin-bottom:22px">
+            <span class="eyebrow">Seven-day rhythm</span>
+            <h2 id="journey-title">七天节奏：从认识街道到读懂城市</h2>
+            <p>高端七天探花的七日设计遵循“先低后高、再回落”的节奏：前两天走进街巷，中间三天进入建筑、艺术与餐桌，最后两天用于沉淀与总结。以下为通用框架，实际动线会按照城市与季节调整。</p>
+          </div>
+          <div class="checklist">
+            <div class="check-item">
+              <span class="check-num" aria-hidden="true">1</span>
+              <div><b>第一天 · 落地与街道</b><span>接站、入住、简短行前说明；傍晚步行一小时，认识街角与便利店，让身体先适应这座城市。</span></div>
+            </div>
+            <div class="check-item">
+              <span class="check-num" aria-hidden="true">2</span>
+              <div><b>第二天 · 清晨市集</b><span>六点半出发的菜场动线，随后在老店吃一顿早餐，上午回住处休息，下午进入第一处老宅探访。</span></div>
+            </div>
+            <div class="check-item">
+              <span class="check-num" aria-hidden="true">3</span>
+              <div><b>第三天 · 建筑与街区</b><span>由建筑引路人带队走两段街区，理解城市在近百年间的变化；晚间安排第一场私厨宴席。</span></div>
+            </div>
+            <div class="check-item">
+              <span class="check-num" aria-hidden="true">4</span>
+              <div><b>第四天 · 艺术与收藏</b><span>上午美术馆与私人收藏空间，下午艺术家工作室，晚间是轻松的酒廊时间，不设硬性安排。</span></div>
+            </div>
+            <div class="check-item">
+              <span class="check-num" aria-hidden="true">5</span>
+              <div><b>第五天 · 手艺与对谈</b><span>拜访手艺人，进行一次两小时的对谈；傍晚回到城市高处，看一次完整的日落与灯光交替。</span></div>
+            </div>
+            <div class="check-item">
+              <span class="check-num" aria-hidden="true">6</span>
+              <div><b>第六天 · 自由与留白</b><span>上午自由活动，管家提供三条可选动线；下午安排一次半日的摄影跟拍，记录这七天的状态。</span></div>
+            </div>
+            <div class="check-item">
+              <span class="check-num" aria-hidden="true">7</span>
+              <div><b>第七天 · 手记与告别</b><span>早餐后整理城市手记，与管家完成一次回顾，随后送站。七天探花的结束，通常也是下一次探访的开始。</span></div>
+            </div>
+          </div>
+        </div>
+        <aside>
+          <figure class="figure-card">
+            <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=900&q=70" alt="高端七天探花行程中的清晨市集，摊主整理当日食材，呈现城市日常的一面" loading="lazy" width="900" height="620">
+            <figcaption>第二天清晨六点半的市集动线，是高端七天探花中最少被拍下、却最被记住的一段。</figcaption>
+          </figure>
+          <div class="card" style="margin-top:18px">
+            <h3>节奏为什么重要</h3>
+            <p>七天探花刻意保留了两段空白时间与一次自由日。过度填满的行程会让人疲惫，而疲惫会让人丧失观察力。我们更希望你带着好奇走完每一天，而不是带着清单。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="section" aria-label="高端七天探花服务数据">
+    <div class="wrap">
+      <div class="metrics">
+        <div class="metric"><b>8 年</b><span>自 2018 年起持续运营城市探访项目</span></div>
+        <div class="metric"><b>5 座</b><span>常驻城市：上海、北京、成都、杭州、深圳</span></div>
+        <div class="metric"><b>2,400+</b><span>完成七天深度探访的同行者</span></div>
+        <div class="metric"><b>96%</b><span>复盘调研中愿意再次同行</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 城市笔记 -->
+  <section class="section bg-white" id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Field notes</span>
+        <h2 id="stories-title">城市笔记：七天探花现场记录</h2>
+        <p>以下是近期同行者与引路人留下的现场记录。你可以按城市或主题筛选，也可以搜索关键词快速定位你关心的那一段。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="noteSearch" style="position:absolute;left:-9999px">搜索城市笔记</label>
+          <input id="noteSearch" type="search" placeholder="搜索城市、主题或场景，例如：武康路 / 私厨" autocomplete="off">
+          <span class="mag" aria-hidden="true">⌕</span>
+        </div>
+        <div class="chips" role="group" aria-label="按主题筛选城市笔记">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="建筑" aria-pressed="false">建筑</button>
+          <button class="chip" data-filter="餐桌" aria-pressed="false">餐桌</button>
+          <button class="chip" data-filter="街巷" aria-pressed="false">街巷</button>
+          <button class="chip" data-filter="夜游" aria-pressed="false">夜游</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint">共 <b>6</b> 条记录，点击“展开”可查看作者信息。</p>
+
+      <div class="grid grid-3" id="noteGrid">
+        <article class="story" data-tags="建筑 街巷" data-text="武康路 老洋房 上海 建筑 引路人 尺度 窗 砖">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="高端七天探花上海行程中探访的武康路老洋房街景，梧桐与砖墙对应建筑主题" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <div class="story-meta">上海 · 建筑</div>
+            <h3>武康路的窗，为什么开在这个高度</h3>
+            <p>建筑引路人带着我们在一栋 1930 年代的住宅前站了二十分钟。他没有讲年代，只让我们数窗台的高度。后来才明白，这些数字背后是当时的居住方式与气候判断。</p>
+            <div class="story-actions">
+              <button class="mini-btn like-btn" data-base="128">♥ 喜欢 <span>128</span></button>
+              <button class="mini-btn fav-btn" data-active="false">☆ 收藏</button>
+              <button class="more-link" data-author="林砚，建筑学硕士，高端七天探花建筑主题常驻引路人，十年老城街区研究经历。">展开</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tags="餐桌 街巷" data-text="私厨 宴席 菜场 食材 成都 厨房 主厨">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="高端七天探花成都行程中的私厨宴席，餐桌上摆放当季食材与中式餐具" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <div class="story-meta">成都 · 餐桌</div>
+            <h3>从菜场到私厨，中间只有四个小时</h3>
+            <p>上午在市集挑到的食材，下午四点出现在主厨的工作台上。这一天的探访没有景点，只有一条从摊位通向厨房的路径，却比任何一条商业街都更有味道。</p>
+            <div class="story-actions">
+              <button class="mini-btn like-btn" data-base="214">♥ 喜欢 <span>214</span></button>
+              <button class="mini-btn fav-btn" data-active="false">☆ 收藏</button>
+              <button class="more-link" data-author="周予安，高端七天探花餐桌主题策划，曾在餐饮行业负责食材采购与菜单设计。">展开</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tags="街巷" data-text="清晨 市集 摊主 早餐 杭州 巷子 日常">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=70" alt="高端七天探花杭州行程清晨的街巷与市集，行人稀少，居民开始一天的生活" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <div class="story-meta">杭州 · 街巷</div>
+            <h3>六点半的城市，只有两种人</h3>
+            <p>摆摊的人和散步的人。七天的探花行程里，我们安排了两次这个时辰出门。不是为了拍照，而是因为只有在这个时间，街巷才恢复它原本的功能。</p>
+            <div class="story-actions">
+              <button class="mini-btn like-btn" data-base="176">♥ 喜欢 <span>176</span></button>
+              <button class="mini-btn fav-btn" data-active="false">☆ 收藏</button>
+              <button class="more-link" data-author="顾清和，高端七天探花街巷动线设计者，长期记录城市清晨时段的市集与店铺。">展开</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tags="夜游" data-text="酒廊 天台 夜景 深圳 高处 灯光 夜晚">
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=70" alt="高端七天探花深圳行程的天台酒廊夜景，城市灯光映在玻璃与酒具上" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <div class="story-meta">深圳 · 夜游</div>
+            <h3>天台的风，把一天的节奏吹慢</h3>
+            <p>第三晚的酒廊安排在一处需要引荐才能进入的天台。风很大，人很少，城市的灯光在远处连成一条线。同行的朋友说，这是七天里第一次真正停下来。</p>
+            <div class="story-actions">
+              <button class="mini-btn like-btn" data-base="243">♥ 喜欢 <span>243</span></button>
+              <button class="mini-btn fav-btn" data-active="false">☆ 收藏</button>
+              <button class="more-link" data-author="许行舟，高端七天探花夜游主题负责人，熟悉多座城市的酒廊与小型演出空间。">展开</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tags="建筑 餐桌" data-text="老宅 私宴 北京 收藏 空间 讲解 建筑">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=70" alt="高端七天探花北京行程中的老宅改造空间，木结构与陈列家具构成探访场景" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <div class="story-meta">北京 · 建筑</div>
+            <h3>一座老宅被改造之后，还剩下什么</h3>
+            <p>在第四天的探访里，我们在一处老宅改造空间吃了顿午饭。讲解的人很克制，只说了三处保留、两处舍弃。最后大家讨论得最多的，是那些被舍弃的部分。</p>
+            <div class="story-actions">
+              <button class="mini-btn like-btn" data-base="198">♥ 喜欢 <span>198</span></button>
+              <button class="mini-btn fav-btn" data-active="false">☆ 收藏</button>
+              <button class="more-link" data-author="沈知其，高端七天探花空间与建筑内容顾问，参与过多处历史建筑的适应性改造记录。">展开</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tags="夜游 街巷" data-text="夜游 演出 街巷 上海 小店 引路人 夜晚">
+          <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=800&q=70" alt="高端七天探花上海夜游动线中的小型演出空间，暖色灯光下观众专注观看" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <div class="story-meta">上海 · 夜游</div>
+            <h3>九点以后，还有一间屋子在演奏</h3>
+            <p>没有招牌、没有海报，只有四十个座位。这类小型演出空间是七天探花夜游动线里的常客，它们安静地证明，城市的夜晚并不只有一种过法。</p>
+            <div class="story-actions">
+              <button class="mini-btn like-btn" data-base="267">♥ 喜欢 <span>267</span></button>
+              <button class="mini-btn fav-btn" data-active="false">☆ 收藏</button>
+              <button class="more-link" data-author="唐未央，高端七天探花演出与酒廊资源对接人，长期记录小型现场演出空间。">展开</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="result-hint" id="emptyHint" style="display:none">没有找到匹配的笔记，换一个关键词试试，例如“私厨”“老宅”“天台”。</p>
+    </div>
+  </section>
+
+  <!-- 保障与问答 -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head" style="margin-bottom:22px">
+            <span class="eyebrow">Transparency</span>
+            <h2 id="faq-title">交付清单：高端七天探花承诺什么</h2>
+            <p>我们相信清晰的承诺比漂亮的形容词更有价值。以下每一项都会写进行程确认单，并在出行前与同行者逐条确认。</p>
+          </div>
+          <div class="checklist">
+            <div class="check-item">
+              <span class="check-num" aria-hidden="true">A</span>
+              <div><b>费用透明</b><span>行程确认单列明包含项目与不包含项目，私厨、门票、接送与管家服务均逐项标注，不设隐藏加价。</span></div>
+            </div>
+            <div class="check-item">
+              <span class="check-num" aria-hidden="true">B</span>
+              <div><b>引路人可查</b><span>每位引路人的背景、擅长主题与既往带团记录，可在出行前向管家索取，不安排临时替换。</span></div>
+            </div>
+            <div class="check-item">
+              <span class="check-num" aria-hidden="true">C</span>
+              <div><b>行程可调</b><span>七天探花允许每日保留两小时弹性时间。如遇天气或场地变化，管家会在四小时内给出替代方案。</span></div>
+            </div>
+            <div class="check-item">
+              <span class="check-num" aria-hidden="true">D</span>
+              <div><b>隐私优先</b><span>同行者信息、拍摄素材与手记内容仅用于服务本身，未经同意不对外发布，拍摄可随时中止。</span></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="section-head" style="margin-bottom:18px">
+            <span class="eyebrow">FAQ</span>
+            <h2 style="font-size:clamp(1.4rem,2.4vw,1.8rem)">常见问题</h2>
+          </div>
+          <div class="faq">
+            <details open>
+              <summary>高端七天探花具体的七天是怎么安排的？</summary>
+              <div class="answer">通用节奏为：第一天落地与街道漫步，第二天清晨市集与老宅，第三天建筑与街区，第四天艺术与收藏，第五天手艺人与对谈，第六天自由日与摄影，第七天手记整理与送站。实际动线会根据城市、季节与同行者偏好微调，出行前会收到完整日程。</div>
+            </details>
+            <details>
+              <summary>三档方案的主要区别在哪里？</summary>
+              <div class="answer">轻享版以城市日常探访为主，两人成行；臻选版增加引路人数量、私厨场次与夜游动线，小团四人以内；定制版不限人数，场景层级可开放至最高，并支持独立宴席与专属对谈嘉宾。</div>
+            </details>
+            <details>
+              <summary>探花行程适合怎样的同行者？</summary>
+              <div class="answer">适合愿意花时间理解一座城市的人，包括短途出行的商务人士、结伴同行的朋友、以及希望放慢节奏的家庭。行程强度中等，每日步行约八千到一万四千步，含两次清晨出行。</div>
+            </details>
+            <details>
+              <summary>如何预约？临近日期还能安排吗？</summary>
+              <div class="answer">可直接点击页面下方的预约入口，或拨打 400-000-0707。常规预约建议提前十四天，旺季与节假日建议提前三十天。若临近日期出发，管家会评估资源是否可及并给出可行方案。</div>
+            </details>
+            <details>
+              <summary>费用是否包含餐饮与门票？</summary>
+              <div class="answer">包含行程单列明的私厨宴席、已预约场景的门票与入场费、全程接送与管家服务。不包含个人购物、额外酒水与行程外的自由活动消费，行程确认单会逐项标注。</div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评价 -->
+  <section class="section bg-white" aria-labelledby="quotes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2 id="quotes-title">同行者怎么说</h2>
+        <p>以下反馈来自完成七天探花行程后的复盘回访，均已获得本人同意。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>最大的不同是“不赶”。每天只安排两到三件事，剩下的时间可以坐在路边看人。七天结束后，我记住了三条街的名字，而不是七张照片。</p>
+          <footer><b>陈先生</b><span>深圳同行者 · 臻选版</span></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>管家很细。第二天我随口说想找一家老理发店，当天傍晚就安排上了。这种响应不是流程化能替代的，是有人真的在听。</p>
+          <footer><b>苏女士</b><span>杭州同行者 · 定制版</span></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>作为拍摄者，我最喜欢第六天的半天跟拍。光线是最好的时候，位置也是提前踩过的，不需要摆拍，人来就好。</p>
+          <footer><b>邵先生</b><span>北京同行者 · 定制版</span></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="book" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">预约你的七天城市读本</h2>
+          <p>告诉我们城市、日期同行人数与偏好的主题，管家将在 24 小时内回复一份初步行程建议。2026 冬季档期已开放，每城每日限量六组。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start">
+          <button class="btn-white" id="bookBtn">提交预约意向</button>
+          <button class="btn" id="copyBtn" style="background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="dot" aria-hidden="true"></span>高端七天探花</div>
+        <p>七天深度探访与私享行程定制品牌，覆盖上海、北京、成都、杭州、深圳五座常驻城市。以建筑、餐桌、街巷、艺术与夜游为线索，陪同行者把一座城市读到位。</p>
+      </div>
+      <div>
+        <h4>行程内容</h4>
+        <ul>
+          <li><a href="#theme">探访主题</a></li>
+          <li><a href="#plans">七天行程方案</a></li>
+          <li><a href="#journey">七日节奏</a></li>
+          <li><a href="#stories">城市笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常驻城市</h4>
+        <ul>
+          <li><a href="#stories">上海 · 建筑与夜游</a></li>
+          <li><a href="#stories">北京 · 老宅与收藏</a></li>
+          <li><a href="#stories">成都 · 餐桌与市集</a></li>
+          <li><a href="#stories">杭州 · 街巷与清晨</a></li>
+          <li><a href="#stories">深圳 · 高处与海风</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与预约</h4>
+        <ul>
+          <li><a href="#book">预约意向提交</a></li>
+          <li><a href="#faq">透明交付承诺</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 高端七天探花 · 保留所有权利</span>
+      <span>预约热线 400-000-0707 · 服务时间 09:00–21:00</span>
+    </div>
+  </div>
+</footer>
+
+<button class="float-top" id="floatTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-card">
+    <h3 id="authorTitle">引路人信息 <button class="x" data-close aria-label="关闭弹窗">✕</button></h3>
+    <p class="author-line">高端七天探花 · 在地引路人</p>
+    <p id="authorBody">—</p>
+    <p style="color:var(--muted);font-size:.88rem">引路人均可按出行前要求核实背景与带团记录，具体安排以行程确认单为准。</p>
+  </div>
+</div>
+
+<div class="modal" id="bookModal" role="dialog" aria-modal="true" aria-labelledby="bookTitle">
+  <div class="modal-card">
+    <h3 id="bookTitle">预约意向 <button class="x" data-close aria-label="关闭弹窗">✕</button></h3>
+    <p id="bookPlanHint">请填写以下信息，管家将在 24 小时内与您联系。</p>
+    <form id="bookForm">
+      <div class="form-row">
+        <input type="text" id="bName" placeholder="您的称呼" required>
+        <input type="tel" id="bPhone" placeholder="联系电话" required>
+        <input type="text" id="bCity" placeholder="意向城市，例如：上海" required>
+        <textarea id="bNote" rows="3" placeholder="同行人数、日期与兴趣主题（选填）"></textarea>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+        <button class="btn btn-primary" type="submit">提交意向</button>
+        <button class="btn btn-ghost" type="button" data-close>稍后再说</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navlinks = document.getElementById('navlinks');
+  burger.addEventListener('click', function(){
+    var open = navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navlinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navlinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            var isCur = a.getAttribute('href') === '#' + en.target.id;
+            if(isCur){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 弹窗通用 */
+  var lastFocus = null;
+  function openModal(el){
+    lastFocus = document.activeElement;
+    el.classList.add('open');
+    var f = el.querySelector('input,button,textarea');
+    if(f){ f.focus(); }
+  }
+  function closeModal(el){
+    el.classList.remove('open');
+    if(lastFocus){ lastFocus.focus(); }
+  }
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m || e.target.hasAttribute('data-close')){
+        closeModal(m);
+      }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.open').forEach(closeModal);
+    }
+  });
+
+  /* 作者信息弹窗 */
+  var authorModal = document.getElementById('authorModal');
+  var authorBody = document.getElementById('authorBody');
+  document.querySelectorAll('.more-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      authorBody.textContent = btn.getAttribute('data-author') || '暂无更多信息。';
+      openModal(authorModal);
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-base'),10) || 0;
+    var span = btn.querySelector('span');
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      var n = liked ? base + 1 : base;
+      span.textContent = n;
+      btn.style.borderColor = liked ? 'var(--brand)' : '';
+      btn.style.color = liked ? 'var(--brand)' : '';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked){ showToast('已记录你的喜欢，感谢反馈'); }
+    });
+    btn.setAttribute('aria-pressed','false');
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-active') === 'true';
+      on = !on;
+      btn.setAttribute('data-active', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏这一段城市笔记' : '已取消收藏');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('noteSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var stories = Array.prototype.slice.call(document.querySelectorAll('#noteGrid .story'));
+  var resultHint = document.getElementById('resultHint');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    stories.forEach(function(s){
+      var tags = (s.getAttribute('data-tags') || '').split(/\s+/);
+      var text = ((s.getAttribute('data-text') || '') + ' ' + s.textContent).toLowerCase();
+      var tagOk = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var qOk = (q === '') || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      s.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    resultHint.innerHTML = '共 <b>' + visible + '</b> 条记录，点击“展开”可查看作者信息。';
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 方案选择 -> 预约弹窗 */
+  var bookModal = document.getElementById('bookModal');
+  var bookPlanHint = document.getElementById('bookPlanHint');
+  document.querySelectorAll('[data-plan]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      bookPlanHint.textContent = '您选择的方案：' + btn.getAttribute('data-plan') + '。请填写以下信息，管家将在 24 小时内与您联系。';
+      openModal(bookModal);
+    });
+  });
+  document.getElementById('bookBtn').addEventListener('click', function(){
+    bookPlanHint.textContent = '请填写以下信息，管家将在 24 小时内与您联系。';
+    openModal(bookModal);
+  });
+
+  /* 预约表单提交 */
+  var bookForm = document.getElementById('bookForm');
+  bookForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('bName').value.trim();
+    closeModal(bookModal);
+    showToast((name ? name + '，' : '') + '预约意向已提交，管家将在 24 小时内联系您');
+    bookForm.reset();
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(url){
+    var ta = document.createElement('textarea');
+    ta.value = url;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      showToast('本页链接已复制到剪贴板');
+    }catch(err){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var floatTop = document.getElementById('floatTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ floatTop.classList.add('show'); }
+    else { floatTop.classList.remove('show'); }
+  }, {passive:true});
+  floatTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
